@@ -1,0 +1,12 @@
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+.vscode
+.idea
+poetry.lock
+test/
+README.md
+*.md
+.DS_Store
